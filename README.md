@@ -1,12 +1,12 @@
 # Vault
 
-[![Release](https://img.shields.io/github/v/release/andres-al-campos/Vault?color=007ec6)](https://github.com/andres-al-campos/Vault/releases/latest)
-![macOS, Apple silicon](https://img.shields.io/badge/macOS-Apple%20silicon-5E5CE6?logo=apple&logoColor=white)
-[![License](https://img.shields.io/github/license/andres-al-campos/Vault?color=2a8f3a)](LICENSE)
-
 ![Vault archiving NASA's channel: the ten most popular videos downloading, then one playing](docs/demo.webp)
 
 See every video on a YouTube channel and download the ones you want. Subscribe to a channel to automatically download its new videos. Open each one in its own tab in the built-in player, which remembers where you left off.
+
+[![Release](https://img.shields.io/github/v/release/andres-al-campos/Vault?color=007ec6)](https://github.com/andres-al-campos/Vault/releases/latest)
+![macOS, Apple silicon](https://img.shields.io/badge/macOS-Apple%20silicon-5E5CE6?logo=apple&logoColor=white)
+[![License](https://img.shields.io/github/license/andres-al-campos/Vault?color=2a8f3a)](LICENSE)
 
 ## Why Vault
 
