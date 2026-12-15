@@ -1009,7 +1009,7 @@ function card(v) {
   ].filter(Boolean).join(" · ");
   return `
     <div class="card" data-id="${esc(v.id)}">
-      <div class="thumb ${playable ? "playable" : ""}" ${playable ? `data-act="play" title="Play ${esc(v.title)}"` : ""}>
+      <div class="thumb ${playable ? "playable" : ""}" ${playable ? `data-act="play" role="button" tabindex="0" aria-label="Play ${esc(v.title)}" title="Play ${esc(v.title)}"` : ""}>
         <img loading="lazy" src="${thumb(v.id)}" alt="">
         ${fmtDur(v.duration) ? `<span class="dur">${fmtDur(v.duration)}</span>` : ""}
         ${isMembers(v) ? `<span class="badge">Members only</span>` : ""}
@@ -1060,6 +1060,13 @@ function syncCard(id) {
   const v = gridVideos.get(id);
   if (b && v) b.outerHTML = cardButton(v);
 }
+
+// The thumbnail is the play button, so the keys a button takes press it too.
+gridEl.addEventListener("keydown", (e) => {
+  if ((e.key !== "Enter" && e.key !== " ") || e.target.dataset?.act !== "play") return;
+  e.preventDefault();
+  openVideo(e.target.closest(".card").dataset.id, { background: e.metaKey });
+});
 
 gridEl.addEventListener("click", (e) => {
   const target = e.target.closest("[data-act]");

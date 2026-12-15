@@ -115,6 +115,8 @@ body {
 .search .add[hidden] { display: none; }
 .search input { flex: 1; min-width: 0; border: 0; outline: 0; font-weight: 400; font-size: 14px; font-family: inherit; background: transparent; color: inherit; }
 .search input::placeholder { color: var(--muted); }
+/* The field drops its own outline, so the box shows focus, as .find's does. */
+.search:focus-within { border-color: var(--hover-line); }
 
 .btn { border: 0; border-radius: 10px; padding: 9px 15px; font-weight: 600; font-size: var(--ctl-text); font-family: inherit; cursor: pointer; transition: 0.15s; }
 .btn:disabled { opacity: 0.5; cursor: default; }
@@ -477,7 +479,13 @@ body {
 .thumb.playable:hover img { filter: brightness(0.72); }
 .thumb .play { position: absolute; inset: 0; display: grid; place-items: center;
   color: #fff; font-size: 26px; opacity: 0; transition: 0.18s; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); }
-.thumb.playable:hover .play { opacity: 1; }
+.thumb.playable:hover .play, .thumb.playable:focus-visible .play { opacity: 1; }
+/* Inset, since the card clips anything outside the thumbnail, and on a layer of
+   its own, since the image (absolutely placed) would paint over an outline. */
+.thumb.playable:focus-visible { outline: none; }
+.thumb.playable:focus-visible::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 4px rgba(0, 0, 0, 0.5); }
+.thumb.playable:focus-visible img { filter: brightness(0.72); }
 /* In the members badge's place: a video is one or the other. Grey, since it
    says who can see it, not that anything is wrong. */
 .badge.unlisted { color: #c9ccd3; }
