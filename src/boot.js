@@ -4,6 +4,6 @@
 // `import.meta.env.DEV` is false in a packaged build, which drops the stand-in
 // and its fixture from the bundle.
 const backend = import.meta.env.DEV && !window.__TAURI_INTERNALS__
-  ? import("../drive/fake-backend.js")
+  ? import("../tests/drive/fake-backend.js")
   : Promise.resolve();
 backend.then(() => import("./main.js"));
