@@ -14,7 +14,7 @@
   /* Failures and things to retry. */
   --warn: #b86e00;
   --accent-soft: #e8f5ec;
-  --accent-soft-fg: #1a7f43;
+  --accent-soft-fg: #187a40; /* 4.7:1 on --accent-soft (AA); #1a7f43 was 4.49 */
   --accent-soft-line: #cfe9d9;
   --track: #eceae4;
   --done: #2f9e5a;
