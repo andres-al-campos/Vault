@@ -1,12 +1,20 @@
+<div align="center">
+
+<img src="src-tauri/icons/128x128@2x.png" width="128" alt="">
+
 # Vault
 
-![Vault archiving NASA's channel: the ten most popular videos downloading, then one playing](docs/demo.webp)
+**Archive a YouTube channel you love.**
+
+<a href="https://github.com/andres-al-campos/Vault/releases/latest"><img src="docs/download.svg" height="52" alt="Download for Mac"></a>
+
+Free and open source · Apple silicon · [Build from source](#option-2-build-from-source)
+
+<p><img src="docs/demo.webp" alt="Vault archiving NASA's channel: the ten most popular videos downloading, then one playing"></p>
+
+</div>
 
 See every video on a YouTube channel and download the ones you want. Subscribe to a channel to automatically download its new videos. Open each one in its own tab in the built-in player, which remembers where you left off.
-
-[![Release](https://img.shields.io/github/v/release/andres-al-campos/Vault?color=007ec6)](https://github.com/andres-al-campos/Vault/releases/latest)
-![macOS, Apple silicon](https://img.shields.io/badge/macOS-Apple%20silicon-5E5CE6?logo=apple&logoColor=white)
-[![License](https://img.shields.io/github/license/andres-al-campos/Vault?color=2a8f3a)](LICENSE)
 
 ## Why Vault
 
@@ -65,7 +73,7 @@ brew install yt-dlp ffmpeg mpv
 ### Option 1: download
 
 1. Download the zip from the [latest release](https://github.com/andres-al-campos/Vault/releases/latest), unzip it and drag Vault into Applications.
-2. Open it. If macOS blocks it, go to System Settings → Privacy & Security and click **Open Anyway**.
+2. Open it. macOS will block it the first time, because Vault isn't notarized: that takes a paid Apple developer account. To open it anyway, click **Done**, go to System Settings → Privacy & Security, scroll down to Security, and click **Open Anyway**. The button stays there for about an hour after you try to open the app. You only do this once per download. If you'd rather not, build it from source (Option 2).
 3. Paste a channel's address.
 
 ### Option 2: build from source
